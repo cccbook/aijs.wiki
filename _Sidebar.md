@@ -5,4 +5,4 @@
 * [深度學習](deepLearning)
 
 ## 文章
-* [深度學習背後的算法](deepAlgorithm)
+* [深度學習背後的算法](deepAlgorithm_)
