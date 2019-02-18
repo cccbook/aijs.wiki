@@ -1,4 +1,4 @@
-# 人工智慧 -- 使用 JavaScript
+## [人工智慧 -- 使用 JavaScript](https://misavo.com/view/ai/)
 
 * [深度學習背後的算法](deepAlgorithm)
 * [Tensorflow.js](tensorflowJs)
