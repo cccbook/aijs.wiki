@@ -1,7 +1,5 @@
 # 人工智慧 -- 使用 JavaScript
 
-* 教科書 -- [人工智慧 -- 使用 JavaScript 實作](https://misavo.com/view/ai/)
-
 ## 說明
 
 本課程會從最簡單的 AI 教起，從《爬山演算法與梯度下降法》開始，逐步進入傳統 AI 的世界，探討以下主題：
@@ -15,8 +13,7 @@
 最後進入神經網路的世界，用 tensorflow.js + ml5.js 介紹最新的深度學習 AI 技術！
 
 ## 教材
-
-* 陳鍾誠 -- https://misavo.com/view/ai/
+* 陳鍾誠 -- [人工智慧 -- 使用 JavaScript 實作](https://misavo.com/view/ai/) (教科書)
 * 周莫烦 -- https://morvanzhou.github.io/
   * https://www.youtube.com/user/MorvanZhou
   * [很好的機器學習課程](https://www.youtube.com/user/MorvanZhou/playlists)
