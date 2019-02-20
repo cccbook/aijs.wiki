@@ -1,5 +1,9 @@
 # 主題：深度學習
 
+## 心得
+
+* [捲積神經網路 CNN 的直覺觀念](https://medium.com/%E4%BA%BA%E5%B7%A5%E6%99%BA%E6%85%A7/%E6%8D%B2%E7%A9%8D%E7%A5%9E%E7%B6%93%E7%B6%B2%E8%B7%AF-cnn-%E7%9A%84%E7%9B%B4%E8%A6%BA%E8%A7%80%E5%BF%B5-8e75b272adc)
+
 ## 文章
 
 * [什麼是深度學習 -- 類神經網絡的卷土重來 (作者：李宏毅)](http://speech.ee.ntu.edu.tw/~tlkagk/document/Basic.pdf) (很棒的簡介文章！）
