@@ -16,7 +16,7 @@
 
 ## 教材
 
-* 陳鍾誠 -- https://mdbookspace.com/view/ai/
+* 陳鍾誠 -- https://misavo.com/view/ai/
 * 周莫烦 -- https://morvanzhou.github.io/
   * https://www.youtube.com/user/MorvanZhou
   * [很好的機器學習課程](https://www.youtube.com/user/MorvanZhou/playlists)
