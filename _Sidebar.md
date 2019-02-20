@@ -1,4 +1,5 @@
-## [人工智慧](ai)
+## [人工智慧](Home)
+* [簡介](ai)
 * [優化算法](optimize)
 * [神經網路](neural)
 * [圖形搜尋](search)
@@ -16,7 +17,6 @@
 * [ML5.js](ml5js)
 
 ## 參考
-* [首頁](Home)
 * [影片](video)
 * [數學](math)
 * [參考](reference)
