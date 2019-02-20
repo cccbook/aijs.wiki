@@ -1,5 +1,29 @@
-## 人工智慧 -- 使用 JavaScript
-* [教科書](https://misavo.com/view/ai/)
+## [人工智慧](ai)
+* [優化算法](optimize)
+* [神經網路](neural)
+* [圖形搜尋](search)
+* [電腦下棋](chess)
+* [邏輯推論](logic)
+* [自然語言](nlp)
+* [科學計算](scientific)
+* [影像處理](image)
+* [機器學習](machine_learning)
+* [深度學習](deep_learning)
+* [人造生物](artificial_creature)
+
+## 套件
 * [Tensorflow.js](tensorflowJs)
 * [ML5.js](ml5js)
+
+## 參考
+* [首頁](Home)
+* [影片](video)
+* [數學](math)
+* [參考](reference)
+* [作業](exercise)
+* [時程表](schedule)
+* [展示](demo)
 * [相關資源](reference)
+
+
+
