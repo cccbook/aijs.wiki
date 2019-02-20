@@ -1,0 +1,26 @@
+# 主題：語言處理
+
+## 自然語言理解
+
+* [交談機器人](chatbot) -- 專題研究
+
+## 深度學習語言處理
+
+* [BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding](https://www.facebook.com/groups/Taiwan.AI.Group/permalink/2156566061332490/)
+* [机器学习原来这么有趣！第五章：Google 翻译背后的黑科技：神经网络和序列到序列学习](https://zhuanlan.zhihu.com/p/24590838)
+* [Deep Recurrent Nets character generation demo](https://cs.stanford.edu/people/karpathy/recurrentjs/)
+
+## 機器翻譯
+
+* xdite -- https://github.com/xdite/tx_translate
+  * https://www.facebook.com/xdite/posts/10156822573383552
+  * https://www.facebook.com/xdite/posts/10156822189603552
+  * https://www.facebook.com/xdite/posts/10156829529713552
+* https://github.com/tensorflow/nmt
+* https://translator.microsoft.com/neural/
+  * [機翻大突破！微軟中英新聞翻譯達人類水平](https://www.inside.com.tw/2018/03/15/microsoft-ai-can-translate-chinese-as-well-as-a-human) (這標題太誇張了 ...)
+  * https://www.facebook.com/ccckmit/posts/10156016459376893
+
+## 參考文獻
+
+

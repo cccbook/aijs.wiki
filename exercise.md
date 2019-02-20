@@ -1,0 +1,7 @@
+
+
+## 第一週作業
+
+* 請寫一個副程式尋找函數的最低點，首先尋找 函數 x^2 + 4x - 8 的最低點 ， 然後再用該副程式來尋找 函數 x^4 - 10x^3 + 20x^2 + 5x + 7 的最低點 ，看看是否能成功找到最低點。
+  * 參考程式： https://github.com/cccnqu/ai106b/blob/master/example/02-optimize/hillClimbingSimple.js
+  * 驗證解答： https://www.google.com.tw/search?q=x%5E4+-+10x%5E3+%2B+20x%5E2+%2B+5x+%2B+7&oq=x%5E4+-+10x%5E3+%2B+20x%5E2+%2B+5x+%2B+7&aqs=chrome..69i57.966j0j7&sourceid=chrome&ie=UTF-8

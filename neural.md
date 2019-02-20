@@ -1,0 +1,55 @@
+# 主題：神經網路
+
+* [周莫烦 YouTube : 秒懂神经网络（系列）](https://www.youtube.com/watch?v=lAaCeiqE6CE&list=PLXO45tsB95cJ0U2DKySDmhRqQI9IaGxck) -- 共約 20 集，每集約5分鐘
+  * [科普: 神经网络的黑盒不黑 (深度理解神经网络)](https://www.youtube.com/watch?v=Yp29JqL_dd4)
+* [人工智慧 -- 神經網路簡介](https://mdbookspace.com/view/ai/neural.md)
+  * [用十分鐘理解 《神經網路發展史》 (Slideshare)](https://www.slideshare.net/ccckmit/ss-69447809)
+  * [人工智慧 -- 實作：單層感知器 (Perceptron)](https://mdbookspace.com/view/ai/perceptron.md)
+  * [人工智慧 -- 實作：多層感知器與反傳遞演算法](https://mdbookspace.com/view/ai/backprop.md)
+  * [Andrej Karpathy blog -- Hacker's guide to Neural Networks](http://karpathy.github.io/neuralnets/)
+  * [十分鐘系列 -- 專為程式人寫的神經網路導論 (以反傳遞演算法為入門磚) (Slideshare)](https://www.slideshare.net/ccckmit/ss-92157430)
+
+
+## 理論基礎
+
+* [Andrej Karpathy blog -- Hacker's guide to Neural Networks](http://karpathy.github.io/neuralnets/)
+
+後半 Becoming a Backprop Ninja 當中，da,db,dc,dx 代表梯度，而不是微分符號 (這很容易誤解）
+
+```
+da = a.grad
+db = b.grad
+....
+dx = x.grad
+```
+
+所以才會有下列推導
+
+```
+var x = a * b;
+// and given gradient on x (dx), we saw that in backprop we would compute:
+var da = b * dx;
+var db = a * dx;
+```
+
+這個推導其實對應到下列程式
+
+```js
+var multiplyGate = function(){ };
+multiplyGate.prototype = {
+  forward: function(u0, u1) {
+    // store pointers to input Units u0 and u1 and output unit utop
+    this.u0 = u0;  // u0 = a
+    this.u1 = u1;  // u1 = b
+    this.utop = new Unit(u0.value * u1.value, 0.0);
+    return this.utop;
+  },
+  backward: function() {
+    // take the gradient in output unit and chain it with the
+    // local gradients, which we derived for multiply gate before
+    // then write those gradients to those Units.
+    this.u0.grad += this.u1.value * this.utop.grad; // da = b * dx
+    this.u1.grad += this.u0.value * this.utop.grad; // db = a * dx
+  }
+}
+```
