@@ -12,6 +12,7 @@
 * [深度學習](deep_learning)
 * [卷積神經網路](cnn)
 * [循環神經網路](rnn)
+* [生成對抗網路](gan)
 * [強化學習](reinforcement)
 * [人造生物](artificial_creature)
 * [問題集](question)
