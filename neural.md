@@ -4,6 +4,7 @@
 
 * [陳鍾誠 -- 梯度下降法](https://misavo.com/view/ai/gradientDescendent.md)
 * [陳鍾誠 -- 反傳遞算法](https://misavo.com/view/ai/backPerceptron.md)
+    * 自動微分 -- https://github.com/ccc-js/nn6/blob/master/lib/func.js
 * [十分鐘系列 -- 專為程式人寫的神經網路導論 (以反傳遞演算法為入門磚) (Slideshare)](https://www.slideshare.net/ccckmit/ss-92157430)
 * [Andrej Karpathy blog -- Hacker's guide to Neural Networks](http://karpathy.github.io/neuralnets/)
 
