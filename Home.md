@@ -23,6 +23,9 @@
 * Ian Goodfellow 的深度學習經典教科書
   * 中文版 -- https://github.com/exacity/deeplearningbook-chinese (目前看到 5.6.1)
   * 英文版 -- http://www.deeplearningbook.org/
+* AndrewNg 吳恩達 機器學習教科書
+  * https://github.com/AcceptedDoge/machine-learning-yearning-cn/
+  * PDF -- https://github.com/AcceptedDoge/machine-learning-yearning-cn/blob/master/MLY-zh-cn.pdf
 * http://www.fast.ai/
   * http://course.fast.ai/
 * 3Blue1Brown
