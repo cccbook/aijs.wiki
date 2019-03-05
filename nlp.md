@@ -10,6 +10,7 @@
 * [机器学习原来这么有趣！第五章：Google 翻译背后的黑科技：神经网络和序列到序列学习](https://zhuanlan.zhihu.com/p/24590838)
 * [Deep Recurrent Nets character generation demo](https://cs.stanford.edu/people/karpathy/recurrentjs/)
 * [Neural Reading Comprehension and Beyond -- 陈丹琦的史丹佛博士論文 (PDF)](https://stacks.stanford.edu/file/druid:gd576xb1833/thesis-augmented.pdf) (自然語言理解)
+    * [我對論文的理解筆記](DanqiChen)
 
 ## 機器翻譯
 
