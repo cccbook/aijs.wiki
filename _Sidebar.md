@@ -10,6 +10,9 @@
 * [影像處理](image)
 * [機器學習](machine_learning)
 * [深度學習](deep_learning)
+* [卷積神經網路](cnn)
+* [循環神經網路](rnn)
+* [強化學習](reinforcement)
 * [人造生物](artificial_creature)
 * [問題集](question)
 
