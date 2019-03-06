@@ -18,6 +18,8 @@
 * [問題集](question)
 
 ## 套件
+* [nn6](nn6)
+* [ConvNetJs2](convnetjs2)
 * [Tensorflow.js](tensorflowJs)
 * [ML5.js](ml5js)
 
