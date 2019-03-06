@@ -22,7 +22,12 @@
     * 可以用 MLP 多層感知器模型，但是不需要反傳遞功能。
     * 參考 https://github.com/ccc-js/nn6/blob/master/example/mlpXor.js
 
-## 第四週作業 : 反傳遞算法
+## 第四週作業 ： 自動微分
+
+1. 請寫一個自動微分的程式   
+    * 參考： [附录D——自动微分（Autodiff）](https://www.cnblogs.com/royhoo/p/Autodiff.html)
+
+## 第五週作業 : 反傳遞算法
 
 1. 請用反傳遞算法尋找  x^2 -2x + y^2 +2y - 8 的最低點
 2. 請用反傳遞算法尋找  3x+2y=5, x+y=2 的聯立方程組解答
@@ -32,7 +37,7 @@
 4. 請用反傳遞算法學習 七段顯示器函數
     * 參考 https://github.com/ccc-js/nn6/blob/master/example/mlp7seg.js
 
-## 第五週作業
+## 第六週作業
 
 1. 請用遺傳演算法破解凱薩密碼。
 
