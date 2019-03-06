@@ -18,13 +18,19 @@
 
 1. 請用梯度下降法尋找  x^2 -2x + y^2 +2y - 8 的最低點
 2. 請用梯度下降法尋找  3x+2y=5, x+y=2 的聯立方程組解答
+3. 請用梯度下降法學習  AND, OR, XOR 函數。
+    * 可以用 MLP 多層感知器模型，但是不需要反傳遞功能。
+    * 參考 https://github.com/ccc-js/nn6/blob/master/example/mlpXor.js
 
 ## 第四週作業
 
-1. 請用梯度下降法學習  AND, OR, XOR 函數。
+1. 請用反傳遞算法尋找  x^2 -2x + y^2 +2y - 8 的最低點
+2. 請用反傳遞算法尋找  3x+2y=5, x+y=2 的聯立方程組解答
+3. 請用反傳遞算法學習  AND, OR, XOR 函數。
     * 可以用 MLP 多層感知器模型，但是不需要反傳遞功能。
     * 參考 https://github.com/ccc-js/nn6/blob/master/example/mlpXor.js
-2. 請改用反傳遞算法學習 AND, OR, XOR 函數
+4. 請用反傳遞算法學習 七段顯示器函數
+    * 參考 https://github.com/ccc-js/nn6/blob/master/example/mlp7seg.js
 
 ## 第五週作業
 
