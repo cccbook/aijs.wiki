@@ -16,6 +16,8 @@
 * [強化學習](reinforcement)
 * [人造生物](artificial_creature)
 * [問題集](question)
+* [時程表](schedule)
+* [練習作業](exercise)
 
 ## 套件
 * [nn6](nn6)
@@ -27,8 +29,6 @@
 * [影片](video)
 * [數學](math)
 * [參考](reference)
-* [作業](exercise)
-* [時程表](schedule)
 * [展示](demo)
 * [相關資源](reference)
 
