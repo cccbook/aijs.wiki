@@ -3,6 +3,8 @@
 ## 理論基礎
 
 * [陳鍾誠 -- 梯度下降法](https://misavo.com/view/ai/gradientDescendent.md)
+* 自動微分 -- 
+    * [附录D——自动微分（Autodiff）](https://www.cnblogs.com/royhoo/p/Autodiff.html)
 * [陳鍾誠 -- 反傳遞算法](https://misavo.com/view/ai/backPerceptron.md)
     * nn6 自動微分 -- https://github.com/ccc-js/nn6/blob/master/lib/func.js
     * nn6 反傳遞 -- https://github.com/ccc-js/nn6/blob/master/lib/gate.js
