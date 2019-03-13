@@ -8,7 +8,7 @@
 * [陳鍾誠 -- 反傳遞算法](https://misavo.com/view/ai/backPerceptron.md)
     * nn6 自動微分 -- https://github.com/ccc-js/nn6/blob/master/lib/func.js
     * nn6 反傳遞 -- https://github.com/ccc-js/nn6/blob/master/lib/gate.js
-* [十分鐘系列 -- 專為程式人寫的神經網路導論 (以反傳遞演算法為入門磚) (Slideshare)](https://www.slideshare.net/ccckmit/ss-92157430)
+* [十分鐘系列 -- 專為程式人寫的神經網路導論 (以反傳遞演算法為入門磚) (Slideshare)](https://www.slideshare.net/ccckmit/ss-93434977)
 * [Andrej Karpathy blog -- Hacker's guide to Neural Networks](http://karpathy.github.io/neuralnets/)
 
 後半 Becoming a Backprop Ninja 當中，da,db,dc,dx 代表梯度，而不是微分符號 (這很容易誤解）
