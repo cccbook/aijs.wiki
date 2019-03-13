@@ -20,13 +20,24 @@ db = b.grad
 dx = x.grad
 ```
 
+為了避免誤解，我改用 gx 代表 f 對 x 的梯度，也就是：
+
+```
+ga = a.grad
+gb = b.grad
+....
+gx = x.grad
+```
+
+於是我們得到
+
 所以才會有下列推導
 
 ```
 var x = a * b;
-// and given gradient on x (dx), we saw that in backprop we would compute:
-var da = b * dx;
-var db = a * dx;
+// and given gradient on x (gx), we saw that in backprop we would compute:
+var ga = b * gx;
+var gb = a * gx;
 ```
 
 這個推導其實對應到下列程式
