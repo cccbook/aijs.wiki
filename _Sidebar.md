@@ -2,7 +2,6 @@
 * [簡介](ai)
 * [優化算法](optimize)
 * [神經網路](neural)
-* [神經網路的數學理論](math)
 * [圖形搜尋](search)
 * [電腦下棋](chess)
 * [邏輯推論](logic)
@@ -19,7 +18,7 @@
 * [問題集](question)
 * [時程表](schedule)
 * [練習作業](exercise)
-
+* [數學理論](math)
 
 ## 套件
 * [nn6](nn6)
