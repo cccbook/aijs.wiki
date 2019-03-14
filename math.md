@@ -1,4 +1,4 @@
-# 有數學式的文章
+# 數學理論與計算案例
 
 * [梯度下降法](https://cccbook.github.io/aijs/docs/math/gradient.html)
 * [反傳遞算法](https://cccbook.github.io/aijs/docs/math/backprop.html)
