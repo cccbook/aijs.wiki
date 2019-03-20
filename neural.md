@@ -1,5 +1,11 @@
 # 主題：神經網路
 
+## 數學基礎
+
+* [梯度下降法](https://cccbook.github.io/aijs/docs/math/gradient.html)
+* [反傳遞算法](https://cccbook.github.io/aijs/docs/math/backprop.html)
+    * [反傳遞算法的案例](https://cccbook.github.io/aijs/docs/math/backpropByHand.html)
+
 ## 理論基礎
 
 * [陳鍾誠 -- 梯度下降法](http://misavo.com/view/ai/gradientDescendent.md)
