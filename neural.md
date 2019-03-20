@@ -5,12 +5,12 @@
 * [梯度下降法](https://misavo.com/view/ai/gradientDescendent.md)
 * [反傳遞算法](https://misavo.com/view/ai/backPerceptron.md)
     * [反傳遞算法的案例](https://misavo.com/view/ai/backPerceptronByHand.md)
-    * [反傳遞算法 — 還有用自創的梯度符號講解反傳遞過程的照片]
+    * [反傳遞算法 — 還有用自創的梯度符號講解反傳遞過程的照片](https://medium.com/%E4%BA%BA%E5%B7%A5%E6%99%BA%E6%85%A7/%E5%8F%8D%E5%82%B3%E9%81%9E%E7%AE%97%E6%B3%95-283ddc173eae) (重要 !)
 
 ## 理論基礎
 
 * 自動微分 -- 
-(https://medium.com/%E4%BA%BA%E5%B7%A5%E6%99%BA%E6%85%A7/%E5%8F%8D%E5%82%B3%E9%81%9E%E7%AE%97%E6%B3%95-283ddc173eae) (重要 !)
+
     * [附录D——自动微分（Autodiff）](https://www.cnblogs.com/royhoo/p/Autodiff.html)
 * [陳鍾誠 -- 反傳遞算法](https://misavo.com/view/ai/backPerceptron.md)
     * nn6 自動微分 -- https://github.com/ccc-js/nn6/blob/master/lib/func.js
