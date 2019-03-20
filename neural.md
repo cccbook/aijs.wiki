@@ -1,11 +1,11 @@
 # 主題：神經網路
 
-## 數學基礎
+## 數學基礎 (重要 !)
 
 * [梯度下降法](https://misavo.com/view/ai/gradientDescendent.md)
 * [反傳遞算法](https://misavo.com/view/ai/backPerceptron.md)
     * [反傳遞算法的案例](https://misavo.com/view/ai/backPerceptronByHand.md)
-    * [反傳遞算法 — 還有用自創的梯度符號講解反傳遞過程的照片](https://medium.com/%E4%BA%BA%E5%B7%A5%E6%99%BA%E6%85%A7/%E5%8F%8D%E5%82%B3%E9%81%9E%E7%AE%97%E6%B3%95-283ddc173eae) (重要 !)
+    * [反傳遞算法 — 還有用自創的梯度符號講解反傳遞過程的照片](https://medium.com/%E4%BA%BA%E5%B7%A5%E6%99%BA%E6%85%A7/%E5%8F%8D%E5%82%B3%E9%81%9E%E7%AE%97%E6%B3%95-283ddc173eae)
 
 ## 理論基礎
 
