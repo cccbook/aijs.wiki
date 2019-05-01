@@ -5,6 +5,10 @@
 
 * https://github.com/doodlewind/gomoku (OK!可執行, javascript, 有用 min-max+alpha-beta cut）
 
+## 蒙地卡羅馬可夫搜尋法
+
+* https://medium.com/@quasimik/monte-carlo-tree-search-applied-to-letterpress-34f41c86e238
+
 ## AlphaGo
 
 * [DeepMind AlphaGo Zero Explained](https://www.youtube.com/watch?v=UzYeqAJ2bA8)
