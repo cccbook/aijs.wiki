@@ -1,11 +1,14 @@
 # 電腦下棋
 
+
 ## Gomoku 五子棋
 
 * https://github.com/doodlewind/gomoku (OK!可執行, javascript, 有用 min-max+alpha-beta cut）
 
 ## AlphaGo
 
+* [DeepMind AlphaGo Zero Explained](https://www.youtube.com/watch?v=UzYeqAJ2bA8)
+  * https://github.com/Zeta36/chess-alpha-zero
 * [How to build your own AlphaZero AI using Python and Keras](https://medium.com/applied-data-science/how-to-build-your-own-alphazero-ai-using-python-and-keras-7f664945c188)
   * https://github.com/AppliedDataSciencePartners/DeepReinforcementLearning
 * https://github.com/yangrc1234/Gomoku-Zero 
