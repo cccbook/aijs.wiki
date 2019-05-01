@@ -33,3 +33,5 @@
 * 3Blue1Brown
   * https://www.youtube.com/playlist?list=PLZHQObOWTQDNU6R1_67000Dx_ZCJB-3pi
 * [Gitbook: 数据挖掘十大算法详解](https://wizardforcel.gitbooks.io/dm-algo-top10/content/)
+* [Siraj Raval : YouTube](https://www.youtube.com/channel/UCWN3xxRkmTPmbKwht9FuE5A/playlists)
+  * [The Math of Intelligence](https://www.youtube.com/playlist?list=PL2-dafEMk2A7mu0bSksCGMJEmeddU_H4D)
