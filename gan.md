@@ -1,5 +1,50 @@
 # GAN -- 生成對抗網路
 
+* https://github.com/cccfork/ganlab
+  * https://poloclub.github.io/ganlab/
+* JavaScript 範例 -- https://transcranial.github.io/keras-js/#/mnist-acgan
+  * https://github.com/transcranial/keras-js/blob/master/demos/src/components/models/MnistAcgan.vue
+
+```js
+    createNoise() {
+      const latentSize = 100
+      const noiseVector = []
+      for (let i = 0; i < latentSize; i++) {
+        // uniform random between -1 and 1
+        noiseVector.push(2 * Math.random() - 1)
+      }
+      this.noiseVector = noiseVector
+    },
+    async runModel() {
+      const inputData = {
+        input_2: new Float32Array(this.noiseVector),
+        input_3: new Float32Array([this.digit])
+      }
+      const outputData = await this.model.predict(inputData)
+      this.output = outputData['conv2d_7']
+      this.drawOutput()
+    },
+...
+    onGenerateNewNoise() {
+      if (this.modelLoading || this.modelInitializing) return
+      this.createNoise()
+      this.runModel()
+      this.drawNoise()
+    }
+```
+
+* [Day 28：小學生談『生成對抗網路』(Generative Adversarial Network，GAN）](https://ithelp.ithome.com.tw/articles/10196257)
+* [莫烦 : 生成对抗网络 (GAN)](https://morvanzhou.github.io/tutorials/machine-learning/ML-intro/2-6-GAN/)
+
+* [何謂生成對抗網路? 聽聽頂尖研究員怎麼說](https://blogs.nvidia.com.tw/2017/05/generative-adversarial-network/)
+* [29 歲就做出近 20 年最重要 AI 突破，賦予電腦想像力的男人 Ian Goodfellow](https://buzzorange.com/techorange/2018/03/12/google-super-intern/) -- 生成對抗網路 GAN 的發明人
+* The GAN Zoo
+  * https://deephunt.in/the-gan-zoo-79597dc8c347
+  * https://github.com/hindupuravinash/the-gan-zoo
+  * https://affinelayer.com/pixsrv/
+* [Generative Adversarial Networks (GANs) -- Ian Goodfellow, OpenAI Research Scientist (PDF)](http://www.iangoodfellow.com/slides/2016-12-04-NIPS.pdf)
+
+
 * [周莫烦:生成对抗网络 (GAN)](https://morvanzhou.github.io/tutorials/machine-learning/ML-intro/2-6-GAN/)
 * [李宏毅 -- GAN Lecture](https://www.youtube.com/watch?v=G0dZc-8yIjE&list=PLJV_el3uVTsMd2G9ZjcpJn1YfnM9wVOBf)
   * 目前看完 [第一集](https://www.youtube.com/watch?v=G0dZc-8yIjE&list=PLJV_el3uVTsMd2G9ZjcpJn1YfnM9wVOBf)
