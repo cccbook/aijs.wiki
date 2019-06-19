@@ -5,6 +5,9 @@
 ## JavaScript
 
 * https://github.com/justadudewhohacks/face-api.js (讚！）
+    * Easy Face Recognition Tutorial With JavaScript -- https://www.youtube.com/watch?v=AZ4PdALMqx0
+    * Build Real Time Face Detection With JavaScript -- https://www.youtube.com/watch?v=CVClHLwv-4I
+    * https://itnext.io/realtime-javascript-face-tracking-and-face-recognition-using-face-api-js-mtcnn-face-detector-d924dd8b5740
 
 ## OpenCV
 
