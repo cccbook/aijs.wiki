@@ -1,5 +1,6 @@
 # GAN -- 生成對抗網路
 
+* https://reiinakano.com/gan-playground/
 * https://github.com/cccfork/ganlab
   * https://poloclub.github.io/ganlab/
 * JavaScript 範例 -- https://transcranial.github.io/keras-js/#/mnist-acgan
