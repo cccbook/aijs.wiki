@@ -4,7 +4,7 @@
 
 ## JavaScript
 
-* https://github.com/justadudewhohacks/face-api.js
+* https://github.com/justadudewhohacks/face-api.js (讚！）
 
 ## OpenCV
 
