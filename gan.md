@@ -1,5 +1,7 @@
 # GAN -- 生成對抗網路
 
+* [造中文字體太辛苦 建中生出妙招奪科展大獎](https://itnext.io/18-tips-for-training-your-own-tensorflow-js-models-in-the-browser-3e40141c9091)
+    * 邱泓翔的研究作品「運用GAN實現字體風格轉換」拿下耶魯科學與工程特別獎及大會金牌獎兩項大獎。
 * https://reiinakano.com/gan-playground/
 * https://github.com/cccfork/ganlab
   * https://poloclub.github.io/ganlab/
