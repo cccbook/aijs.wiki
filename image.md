@@ -1,3 +1,7 @@
 # 影像處理
 
 * https://misavo.com/view/ai/image.md
+
+## OpenCV
+
+* [Node.js meets OpenCV’s Deep Neural Networks — Fun with Tensorflow and Caffe](https://medium.com/@muehler.v/node-js-meets-opencvs-deep-neural-networks-fun-with-tensorflow-and-caffe-ff8d52a0f072)
